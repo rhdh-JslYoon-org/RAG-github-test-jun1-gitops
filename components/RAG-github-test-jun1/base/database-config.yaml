@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: RAG-github-test-jun1-database-config
+data:
+  VECTORDB_HOST: "RAG-github-test-jun1-database"
+  VECTORDB_PORT: "8000"
